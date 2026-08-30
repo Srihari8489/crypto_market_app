@@ -1,7 +1,7 @@
 Backend run:
 1. cd backend
 2. npm install
-3. Create .env from .env.example if needed
+3. Create .env from .env.example
 4. npm run dev
 
 Flutter run:
