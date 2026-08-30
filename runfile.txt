@@ -1,0 +1,11 @@
+Backend run:
+1. cd backend
+2. npm install
+3. Create .env from .env.example if needed
+4. npm run dev
+
+Flutter run:
+1. cd crypt
+2. flutter pub get
+3. Update the backend base URL if needed (ip address of pc that runs backend)
+4. flutter run

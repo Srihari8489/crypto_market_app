@@ -7,11 +7,15 @@ const notFound = (req, res, next) => {
 
 const errorHandler = (err, req, res, next) => {
   const statusCode = err.response?.status || err.statusCode || 500;
-  const message =
+  let message =
     err.response?.data?.status?.error_message ||
     err.response?.data?.error ||
     err.message ||
     "Internal Server Error";
+
+  if (statusCode === 429) {
+    message = "Rate limit exceeded from CoinGecko. Please wait a moment and try again.";
+  }
 
   res.status(statusCode).json({
     success: false,
